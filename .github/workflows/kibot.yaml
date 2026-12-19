@@ -9,12 +9,28 @@ on:
     paths:
       - '**.kicad_sch'
       - '**.kicad_pcb'
+      - '**.kicad_pro'
+      - '**.kicad_mod'
+      - '**.lib'
+      - '**.dcm'
+      - 'fp-lib-table'
+      - 'sym-lib-table'
+      - 'kibot.yml'
+      - '.kibot/**'
       - '.github/workflows/*'
       - 'jlcpcb/*'
   pull_request:
     paths:
       - '**.kicad_sch'
       - '**.kicad_pcb'
+      - '**.kicad_pro'
+      - '**.kicad_mod'
+      - '**.lib'
+      - '**.dcm'
+      - 'fp-lib-table'
+      - 'sym-lib-table'
+      - 'kibot.yml'
+      - '.kibot/**'
       - '.github/workflows/*'
       - 'jlcpcb/*'
 
@@ -106,7 +122,7 @@ jobs:
         # applied. kikit's own internal DRC has no such exclusion mechanism -
         # it's a plain pass/fail - so it would otherwise re-fail on the J1
         # false positive that's already accepted upstream.
-        ${{ env.KIKIT }} fab jlcpcb --no-drc --assembly --schematic ${{ matrix.schematic }} --ignore J2,P1,P2,J3,U5 ${{ matrix.board }} ${{ matrix.name }}
+        ${{ env.KIKIT }} fab jlcpcb --no-drc --assembly --schematic ${{ matrix.schematic }} --ignore J2,J3,J4,P1,P2,U5 ${{ matrix.board }} ${{ matrix.name }}
 
     - name: upload results
       uses: actions/upload-artifact@v7
