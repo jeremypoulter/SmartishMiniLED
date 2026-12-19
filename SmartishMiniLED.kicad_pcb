@@ -5799,10 +5799,22 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1K"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "918fae61-dabd-44cf-8534-118997c5b072")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfd61f96-61f5-4f19-9496-105b86d0b924")
 			(effects
 				(font
 					(size 1 1)
@@ -7128,10 +7140,22 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED Green"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "4c3bbeec-0d82-4e6d-9836-738c92574d8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c4d5b7b-95ce-45b0-a685-d2737dbed2f8")
 			(effects
 				(font
 					(size 1 1)
@@ -7558,10 +7582,22 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED Red"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "a59a68f7-6111-44fa-b6a8-8d3c46b02836")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d62b5b74-697b-425c-9de5-f10f8950f803")
 			(effects
 				(font
 					(size 1 1)
@@ -7789,6 +7825,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09a00f88-fc61-47d1-bebf-0a1afda0d3ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7976,10 +8024,22 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1K"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "0c52ac2c-f49d-449f-953d-70c490d4b92c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5b0017b-523b-46c4-81ad-c4a92a16a82a")
 			(effects
 				(font
 					(size 1 1)
